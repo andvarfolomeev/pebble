@@ -1,0 +1,10 @@
+.devenv*
+devenv.local.nix
+.direnv
+.idea
+
+compile_commands.json
+.cache/
+build/
+node_modules/
+.lock-waf*
